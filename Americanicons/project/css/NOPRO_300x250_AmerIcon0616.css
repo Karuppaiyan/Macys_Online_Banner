@@ -1,0 +1,165 @@
+.content {
+	width: 300px;
+	height: 250px;
+}
+canvas{
+		position:absolute;
+		left:0;
+		top:0;
+		}
+canvas, svg{
+		position:relative;
+		left:0;
+		top:0;
+		}
+#canvas {
+		z-index:0;
+	}
+	#canvas2 {
+		z-index:0;
+	}
+
+.text_0, .text_1, .text_2, .text_3, .text_4, .text_5 {
+	color: #7f7f7f;
+	text-align: left;
+	font-family: 'Roboto', sans-serif;
+	text-transform: uppercase;
+}
+.text_0 {
+	top: 8px;
+	left: 19px;
+}
+.text_1 {
+	top: 8px;
+	left: 169px;
+}
+.text_2 {
+	top: 36px;
+	left: 20px;
+}
+.text_3 {
+	top: 156px;
+	left: 180px;
+}
+.text_4 {
+	top: 14px;
+	left: 14px;
+}
+.text_5 {
+	top: 70px;
+	left: 10px;
+	z-index:5;
+}
+.text_6 {
+	top: 75px;
+	left: 181px;
+}
+.item_0 {
+	top:140px;
+	left:0px;
+}
+.item_1 {
+	left: 0px;
+}
+.item_2 {
+	left: 0px;
+}
+.logo_star {
+	top: -8px;
+    left: 192px;
+}
+.logo_macys {
+	top: 100px;
+	left: 82px;
+}
+.logo_text {
+	left: 89px;
+	top: 84px;
+}
+.logo_star_1 {
+	top: 11px;
+	left: 52px;
+}
+.logo_macys_1 {
+	top: 12px;
+	left: 100px;
+}
+.logo_text_1 {
+	left: 99px;
+	top: 8px;
+}
+
+.Macys_svg.white #shell path:nth-child(2) {
+	stroke: #fff;
+	stroke-width: .4;
+	stroke-miterlimit: 10;
+}
+.Macys_svg.black #shell path:nth-child(2) {
+	stroke: #000;
+	stroke-width: .4;
+	stroke-miterlimit: 10;
+}
+.cta {
+	top: 188px;
+	left: 185px;
+	opacity: 1;
+	position: absolute;
+	display: inline-block;
+}
+.cta .cta_shell {
+	width: 90px;
+	height: 19px;
+	padding: 3px 2px 0px 4px;
+	letter-spacing: 2px;
+	background-color: rgba(90, 90, 90, 0.5);
+}
+.cta .cta_shell p {
+	font-size: 7pt;
+	line-height: 18px;
+	text-align: center;
+	width: 100%;
+	margin: auto;
+	font-family: 'Montserrat', sans-serif;
+	font-weight: 400;
+	letter-spacing: .2pt;
+	color: #fff;
+}
+.disclaimer {
+	color: #000000;
+	line-height: 10px;
+	font-family: 'Roboto', sans-serif;
+	font-size: 7px;
+	font-weight: 300;
+	letter-spacing: 0px;
+	text-align: center;
+	margin-left: 2px;
+	margin-top: 1px;
+}
+.content:hover .cta_shell {
+	-webkit-animation: out 0.3s forwards;
+	-moz-animation: out 0.3s forwards;
+	animation: out 0.3s forwards;
+	font-weight: bold;
+}
+ @-webkit-keyframes out {
+50% {
+ background-color: rgba(177, 177, 177, 0.7);
+}
+51% {
+ background-color: rgba(177, 177, 177, 0.7);
+}
+100% {
+ background-color: rgba(177, 177, 177, 0.7);
+}
+}
+ @keyframes out {
+50% {
+ background-color: rgba(177, 177, 177, 0.7);
+}
+51% {
+ background-color: rgba(177, 177, 177, 0.7);
+}
+100% {
+ background-color: rgba(177, 177, 177, 0.7);
+}
+}
